@@ -1,0 +1,56 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06122A" />
+      <stop offset="100%" stop-color="#0D2448" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6DCB6" />
+      <stop offset="100%" stop-color="#E8B67A" />
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64B5FF" />
+      <stop offset="100%" stop-color="#277DFF" />
+    </linearGradient>
+    <linearGradient id="laptopGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B3A5B" />
+      <stop offset="100%" stop-color="#0E1B3D" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#72C4FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#07213D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" rx="80" fill="url(#bgGrad)" />
+  <circle cx="420" cy="220" r="180" fill="url(#halo)" />
+  <path d="M240 740H560C606.627 740 644 702.627 644 656V452C644 405.373 606.627 368 560 368H240C193.373 368 156 405.373 156 452V656C156 702.627 193.373 740 240 740Z" fill="rgba(255,255,255,0.05)" />
+  <path d="M240 520C240 540 260 560 300 560H480C520 560 540 540 540 520V470C540 430 520 390 480 390H300C260 390 240 430 240 470V520Z" fill="#0F1F42" />
+  <rect x="280" y="430" width="240" height="140" rx="28" fill="url(#laptopGrad)" />
+  <rect x="300" y="450" width="200" height="80" rx="18" fill="#1A2D56" />
+  <path d="M320 470H480" stroke="#72C4FF" stroke-width="8" stroke-linecap="round" />
+  <path d="M320 500H440" stroke="#72C4FF" stroke-width="6" stroke-linecap="round" />
+  <path d="M320 520H420" stroke="#72C4FF" stroke-width="6" stroke-linecap="round" />
+  <path d="M301 431L260 380" stroke="#72C4FF" stroke-width="10" stroke-linecap="round" opacity="0.8" />
+  <path d="M519 431L560 380" stroke="#72C4FF" stroke-width="10" stroke-linecap="round" opacity="0.8" />
+  <path d="M270 320C270 240 330 180 400 180C470 180 530 240 530 320V360H270V320Z" fill="url(#skinGrad)" />
+  <path d="M280 390C280 350 310 320 350 320H450C490 320 520 350 520 390V470H280V390Z" fill="url(#shirtGrad)" />
+  <path d="M300 460C300 460 290 530 320 560H360V470H300V460Z" fill="url(#skinGrad)" />
+  <path d="M500 460C500 460 510 530 480 560H440V470H500V460Z" fill="url(#skinGrad)" />
+  <path d="M320 300C320 260 350 230 400 230C450 230 480 260 480 300" fill="url(#skinGrad)" />
+  <circle cx="350" cy="305" r="18" fill="#1A2D56" opacity="0.1" />
+  <circle cx="450" cy="305" r="18" fill="#1A2D56" opacity="0.1" />
+  <path d="M360 275C360 275 390 260 400 260C410 260 440 275 440 275" stroke="#0D1C38" stroke-width="8" stroke-linecap="round" />
+  <path d="M355 330C355 330 380 345 400 345C420 345 445 330 445 330" stroke="#0D1C38" stroke-width="8" stroke-linecap="round" />
+  <path d="M300 316C300 316 310 320 318 318" stroke="#0D1C38" stroke-width="6" stroke-linecap="round" />
+  <path d="M500 316C500 316 490 320 482 318" stroke="#0D1C38" stroke-width="6" stroke-linecap="round" />
+  <path d="M430 240C430 240 430 200 450 190" stroke="#72C4FF" stroke-width="10" stroke-linecap="round" opacity="0.6" />
+  <path d="M350 240C350 240 350 200 330 190" stroke="#72C4FF" stroke-width="10" stroke-linecap="round" opacity="0.6" />
+  <g opacity="0.7">
+    <path d="M200 580L135 520" stroke="#72C4FF" stroke-width="8" stroke-linecap="round" />
+    <path d="M590 580L655 520" stroke="#72C4FF" stroke-width="8" stroke-linecap="round" />
+    <circle cx="130" cy="520" r="14" fill="#72C4FF" />
+    <circle cx="665" cy="520" r="14" fill="#72C4FF" />
+  </g>
+  <text x="400" y="760" text-anchor="middle" fill="#EAF2FF" font-family="IBM Plex Sans, sans-serif" font-size="36" font-weight="700">AI Professional</text>
+</svg>
